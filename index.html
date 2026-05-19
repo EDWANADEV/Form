@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire</title>
+    <link rel="stylesheet" href="style.css">
+    
+    </style>
+  </head>
+  <body>
+   <div class="main">
+    <fieldset class="fiel1" >
+      <h1 class="titre">Mon premier formulaire HTML5</h1>
+      <div class="container">
+  <form action="destination.html">
+    <fieldset  class="fiel2">
+      <legend>Vos données personnelles</legend>
+      <label for="nom">Nom</label>
+      <input
+        type="text"
+        name="nom"
+        id="nom"
+        required
+        placeholder=" votre nom"
+      /><br /><br />
+      <label for="prenom">Prenom</label>
+      <input
+        type="text"
+        name="Prenom"
+        id="prenom"
+        required
+        placeholder=" votre prenom"
+      /><br /><br />
+      <label for="date">Date de naissance</label>
+      <input type="date" name="date" id="date" /><br /><br />
+      <fieldset>
+        <br />
+        <legend>Lieu de naissance</legend>
+        <input type="radio" name="lieu" id="Seine-Saint-Denis" checked />
+          <label for="Seine-Saint-Denis">Seine-Saint-Denis</label>
+        <input type="radio" name="lieu" id="Reste du monde" />
+        <label for="Reste du monde">Reste du monde</label>
+      </fieldset><br><br>
+      <fieldset>
+        <legend>Option NSI au bac</legend>
+        <input type="radio" id="Oui" checked name="acord" />
+        <label for="Oui">Oui</label>
+        <input type="radio" name="acord" id="Non"/>
+        <label for="Non">Non</label>
+      </fieldset>
+      <br /><br />
+      <label for="post">Adresse postale</label>
+      <textarea
+        name="Adresse"
+        id="post"
+        rows="2"
+        cols="30"
+        placeholder="Votre adresse"
+        required
+      ></textarea
+      ><br /><br>
+      <label for="codec">Code postal</label>
+      <input
+        type="text"
+        name="code"
+        id="codec"
+        placeholder="93000"
+        required
+      /><br /><br />
+      <label for="coder">Adresse électronique</label>
+      <input
+        type="email"
+        name="adresse"
+        id="coder"
+        placeholder="Votre adresse électronique"
+        required
+      /><br /><br />
+      <label for="page">Page personnelle</label>
+      <input
+        type="url"
+        name="page"
+        id="page"
+        placeholder="Votre page web"
+        required
+      /><br /><br />
+      <label for="tel">Téléphone portable</label>
+      <input
+        type="text"
+        name="tel"
+        id="tel"
+        placeholder="0601234567"
+        required
+      /><br /><br />
+      <label for="semestre">Semestre</label>
+      <select name="semestre" id="semestre">
+        <option value="S1">S1</option>
+        <option value="S2">S2</option>
+        <option value="S3">S3</option>
+        <option value="S4">S4</option>
+        <option value="S5">S5</option>
+        <option selected value="S6">S6</option></select
+      ><br /><br />
+      <label for="niveau">Niveau en HTML</label>
+      <input type="range" name="niveau" id="niveau" min="1" max="10" step="1" /><br /><br />
+      <fieldset>
+        <legend>Connaissances</legend>   
+        <input type="checkbox" name="html" id="HTML" checked />
+        <label for="HTML">HTML</label>
+        <input type="checkbox" name="CSS" id="CSS" />
+        <label for="CSS">CSS</label>
+        <input type="checkbox" name="formulaire" id="formulaire" />
+        <label for="formulaire">formulaire</label>
+        <input type="checkbox" name="JavaScript" id="JavaScript" />
+        <label for="JavaScript">JavaScript</label>
+      </fieldset >
+      <br /><br />
+      <button type="submit">Evoyer</button>
+      <button type="reset">Réinitialiser</button>
+    </fieldset>
+  </form>
+</div>
+<footer>
+  <p>
+    Formulaire réaliser dans le cadre du cours de développement web.
+  </p>
+</footer>
+  </fieldset>
+   </div>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+.titre{
+    font-size: 3em;
+    font-style: normal;
+    font-weight: 900;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: center;
+    text-shadow: 3.5px 3.5px 8px rgb(241, 148, 163);
+    animation: color 2s infinite;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.fiel1{
+    max-width: 800px;
+    border: solid 1px;
+    border-color:#d1b502;
+    border-radius: 20px;
+    padding: 20px;
+    background: #0404e4b3;
+    animation-name: anim ;
+    animation-duration: 2s;
+    
+}
+.fiel2{
+    padding: 15px;
+    border: solid 1px;
+    border-color:#d1b502;
+    border-radius: 20px;
+    margin: 0 0 15px 0;
+    background: white;
+}
+.fiel2 fieldset{
+    box-shadow:2.5px 2.5px 8px #0404e4b3 ;
+}
+.container{
+    padding: 10px;
+    background: white;
+    border: solid 1px;
+    border-color:#d1b502;
+    border-radius: 20px;
+}
+input[type="text"], input[type="date"], 
+[type="email"],
+[type="url"],select,textarea{
+width:100%;
+padding: 10px 0;
+}
+button{
+    width: 120px;
+    padding: 6px 0;
+    margin-right: 10px;
+    border: none;
+    background:#0404e4b3 ;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.1em;
+    margin-top: 12px;
+    cursor: pointer;
+    /* transition:all 1s ease; */
+ 
+}
+input[type="text"]:focus, input[type="date"]:focus, 
+[type="email"]:focus,
+[type="url"]:focus,select:focus,textarea:focus{
+background: rgb(49, 49, 163);
+border: none;
+outline: none;
+border-radius: 5px;
+color: white;
+}
+@keyframes color{
+    0%{
+        color:pink ;
+    }
+    25%{
+        color: greenyellow;
+    }
+    50%{
+        color:violet ;
+    }
+    75%{
+        color:#0ecab18f;
+    }
+    100%{
+       color:plum ;
+    }
+}
+button:last-child{
+    background:#d1b502 ;
+}
+button[type="reset"]:hover{
+    background: linear-gradient(90deg, #0404e4b3,#d1b502 );
+    padding: 10px;
+}
+button[type="submit"]:hover{
+    background: rgb(60, 60, 129);
+}
+@keyframes anim{
+    from{
+        transform: translateY(-400px);
+
+    }
+    to{
+        transform:translateY(0);
+        transform: rotateY
+        (180deg);
+        
+    }
+}
+footer{
+    color: white;
+    font-weight: 800;
+    font-size: 1.2em;
+    margin-top: 6px;
+    text-align: center;
+}
